@@ -1,0 +1,770 @@
+/* ESTILO GERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #000;
+    height: 100vh;
+}
+
+.interface {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.flex {
+    display: flex;
+}
+
+.btn-contato button {
+    padding: 10px 40px;
+    font-size: 18px;
+    font-weight: 600;
+    background-color: #7012dd;
+    border: 0;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+h2.titulo {
+    color: #fff;
+    font-size: 38px;
+    text-align: center;
+}
+
+h2.titulo span {
+    color: #7012dd;
+}
+
+button:hover,
+form .btn-enviar input:hover {
+    box-shadow: 0px 0px 8px #7012dd;
+    transform: scale(1.05);
+}
+
+/* ESTILO DO CABEÇALHO */
+header {
+    padding: 40px 4%;
+}
+
+header>.interface {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header a {
+    color: #5c5c5c;
+    text-decoration: none;
+    display: inline-block;
+    transition: .2s;
+}
+
+.logo img {
+    max-width: 250px; 
+    height: auto;     
+}
+
+header nav.menu-desktop a:hover {
+    color: #fff;
+    transform: scale(1.05);
+}
+
+header nav ul {
+    list-style-type: none;
+}
+
+header nav.menu-desktop ul li {
+    display: inline-block;
+    padding: 0 40px;
+}
+
+/* ESTILO DO MENU MOBILE */
+.btn-abrir-menu{
+    display: none;
+}
+
+.btn-abrir-menu i{
+    color: #7012dd;
+    font-size: 40px;
+}
+
+.menu-mobile{
+    background-color: #000;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 99999;
+    width: 0%;
+    overflow: hidden;
+    transition: .5s;
+}
+
+.menu-mobile.abrir-menu{
+    width: 70%;
+}
+
+.menu-mobile.abrir-menu ~ .overlay-menu{
+    display: block;
+}
+
+.menu-mobile .btn-fechar{
+    padding: 20px 5%;
+}
+
+.menu-mobile .btn-fechar i{
+    color: #7012dd;
+    font-size: 30px;
+}
+
+.menu-mobile nav ul{
+    text-align: right;
+}
+
+.menu-mobile nav ul li a{
+    color: #fff;
+    font-size: 20px;
+    font-weight: 300;
+    padding: 20px 8%;
+    display: block;
+}   
+
+.menu-mobile nav ul li a:hover{
+    background-color: #7012dd;
+    color: #000;
+}
+
+.overlay-menu{
+    background-color: #000000df;
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 88888;
+    display: none;
+}
+
+/* ESTILO DO TOPO DO SITE */
+section.topo-do-site {
+    padding: 40px 4%;
+}
+
+section.topo-do-site .flex {
+    align-items: center;
+    justify-content: center;
+    gap: 90px;
+}
+
+.topo-do-site h1 {
+    color: #fff;
+    font-size: 42px;
+    line-height: 40px;
+}
+
+.topo-do-site .txt-topo-site h1 span {
+    color: #7012dd;
+}
+
+.topo-do-site .txt-topo-site p {
+    color: #fff;
+    margin: 40px 0;
+}
+
+.topo-do-site .img-topo-site img {
+    position: relative;
+    max-width: 600px; 
+    width: 100%;      
+    height: auto;     
+    animation: flutuar 3s ease-in-out infinite alternate;
+}
+
+@keyframes flutuar {
+    0% {
+        top: 0;
+    }
+    100% {
+        top: 30px;
+    }
+}
+
+/* ESTILO DE ÁREAS DE ATUAÇÃO E FERRAMENTAS */
+section.atuacao, section.ferramentas {
+    padding: 40px 4%;
+}
+
+section.atuacao .flex, section.ferramentas .flex {
+    gap: 40px;
+    flex-wrap: wrap; 
+    justify-content: center;
+}
+
+.atuacao-box {
+    color: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    margin-top: 45px;
+    transition: .2s;
+    background-color: #111; 
+    width: 100%;
+    max-width: 320px; 
+    text-align: center;
+}
+
+.atuacao-box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #ffffff78;
+}
+
+.atuacao-box i {
+    font-size: 30px; 
+    color: #7012dd;
+}
+
+.atuacao-box h3 {
+    font-size: 14px;
+    margin: 15px 0;
+}
+
+.atuacao-box p {
+    font-size: 14px;
+    color: #aaa;
+}
+
+/* =======================================================
+   NOVO ESTILO DO SOBRE (FOTO MAIOR E ALINHADA)
+========================================================== */
+section.sobre {
+    padding: 80px 4%;
+}
+
+.flex-sobre {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.img-sobre {
+    width: 45%; /* Garante que a foto tenha um espaço amplo */
+    flex-shrink: 0;
+}
+
+.img-sobre img {
+    max-width: 100%;
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(112, 18, 221, 0.2);
+    /* Removido o translateY(-60px) que esmagava a imagem */
+}
+
+.txt-sobre {
+    width: 55%;
+    color: #fff;
+}
+
+.sobre .txt-sobre h2 {
+    font-size: 40px;
+    line-height: 40px;
+    margin-bottom: 30px;
+}
+
+.sobre .txt-sobre h2 span {
+    color: #7012dd;
+    display: block;
+}
+
+.sobre .txt-sobre p {
+    margin: 20px 0;
+    text-align: justify;
+}
+
+.lista-formacao {
+    list-style: none;
+    margin: 30px 0;
+    padding: 0;
+}
+
+.lista-formacao li {
+    font-size: 16px;
+    color: #ddd;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.lista-formacao li i {
+    color: #7012dd;
+    font-size: 22px;
+}
+
+.meu-perfil {
+    margin: 40px 0;
+    padding: 20px;
+    border-left: 4px solid #7012dd;
+    background-color: #111;
+    border-radius: 0 10px 10px 0;
+}
+
+.meu-perfil h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.meu-perfil h3 span {
+    color: #7012dd;
+}
+
+.meu-perfil .destaque-perfil {
+    color: #7012dd;
+    font-weight: 600;
+    font-size: 17px;
+    margin: 0;
+}
+
+.btn-social button {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    background-color: #7012dd;
+    font-size: 22px;
+    cursor: pointer;
+    margin: 0 5px;
+    transition: .2s;
+}
+
+
+/* =======================================================
+   NOVO ESTILO DO PORTFÓLIO (ORGANIZADO EM GALERIA)
+========================================================== */
+section.portfolio {
+    padding: 80px 4%;
+    box-shadow: 0 0 40px 10px #ffffff1d;
+}
+
+.grid-portfolio {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 60px;
+}
+
+.card-projeto {
+    background-color: #111;
+    border-radius: 30px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #222;
+}
+
+.card-projeto:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(112, 18, 221, 0.2);
+    border-color: #7012dd;
+}
+
+.card-projeto a {
+    text-decoration: none;
+    display: block;
+}
+
+.img-port {
+    width: 100%;
+    height: 320px; /* Altura padronizada para as imagens */
+    position: relative;
+    overflow: hidden;
+}
+
+/* O overlay agora serve só para escurecer a foto e mostrar o botão */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: .3s;
+    z-index: 1;
+}
+
+.card-projeto:hover .overlay {
+    opacity: 1;
+}
+
+.btn-acessar {
+    font-size: 13px;
+    font-weight: 500;
+    color: #fff;
+    background-color: #7012dd;
+    padding: 10px 24px;
+    border-radius: 30px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    box-shadow: 0 0 10px rgba(112, 18, 221, 0.5);
+}
+
+/* Área branca de baixo com os títulos evidentes */
+.info-projeto {
+    padding: 25px;
+    text-align: center;
+}
+
+.info-projeto h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 5px;
+}
+
+.info-projeto p {
+    font-size: 14px;
+    color: #aaa;
+    font-weight: 300;
+}
+
+/* Vídeo do Outdoor */
+.video-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+/* ESTILO DO FORMULÁRIO DE CONTATO */
+section.formulario {
+    padding: 80px 4%;
+}
+
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 40px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    background-color: #242424;
+    border: 0;
+    outline: 0;
+    padding: 20px 15px;
+    border-radius: 15px;
+    color: #fff;
+    font-size: 18px;
+}
+
+form textarea {
+    resize: none;
+    max-height: 200px;
+}
+
+form .btn-enviar {
+    margin-top: 20px;
+    text-align: center;
+}
+
+form .btn-enviar input {
+    width: 120px;
+    background-color: #7012dd;
+    color: #000;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .2s;
+}
+
+/* ESTILO DO RODAPÉ */
+footer {
+    padding: 40px 4%;
+    box-shadow: 0 0 40px 10px #ffffff1d;
+}
+
+.logo-footer img {
+    max-width: 120px; 
+    width: 100%;      
+    height: auto;     
+}
+
+footer .flex {
+    justify-content: space-between;
+}
+
+footer .line-footer {
+    padding: 20px 0;
+}
+
+.borda {
+    border-top: 2px solid #7012dd;
+}
+
+footer .line-footer p i {
+    color: #7012dd;
+    font-size: 22px;
+}
+
+footer .line-footer p a {
+    color: #fff;
+}
+
+/* ========================================= */
+/* ESTILO EXCLUSIVO DA PÁGINA INTERNA DO OUTDOOR */
+/* ========================================= */
+.pagina-projeto {
+    background-color: #000;
+    min-height: 100vh;
+    padding: 60px 4%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+}
+
+.container-projeto {
+    max-width: 1000px;
+    width: 100%;
+    text-align: center;
+}
+
+.btn-voltar {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 40px;
+    transition: .3s ease-in-out;
+    background-color: #111;
+    padding: 12px 28px;
+    border-radius: 30px;
+    border: 1px solid #222;
+}
+
+.btn-voltar:hover {
+    border-color: #7012dd;
+    box-shadow: 0 0 15px rgba(112, 18, 221, 0.4);
+    transform: translateX(-5px);
+}
+
+.btn-voltar i {
+    color: #7012dd;
+    font-size: 18px;
+}
+
+.titulo-projeto {
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.titulo-projeto span {
+    color: #7012dd;
+}
+
+.subtitulo-projeto {
+    font-size: 16px;
+    color: #aaa;
+    font-weight: 300;
+    margin-bottom: 40px;
+}
+
+.wrapper-video {
+    width: 100%;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 0 40px rgba(112, 18, 221, 0.25);
+    background-color: #111;
+    line-height: 0;
+}
+
+.video-principal {
+    width: 100%;
+    height: auto;
+    max-height: 65vh;
+    object-fit: contain;
+}
+
+/* ========================================= */
+/* ESTILOS PARA CELULAR (TUDO RESPONSIVO)    */
+/* ========================================= */
+@media screen and (max-width: 1020px) {
+    .flex, .flex-sobre {
+        flex-direction: column;
+        gap: 40px !important; 
+    }
+
+    .topo-do-site .flex {
+        flex-direction: column-reverse;
+    }
+
+    h2.titulo {
+        font-size: 28px !important; 
+        line-height: 34px;
+    }
+
+    .menu-desktop, .btn-contato {
+        display: none;
+    }
+
+    .btn-abrir-menu {
+        display: block;
+    }
+
+    section.topo-do-site {
+        padding: 40px 5%;
+    }
+
+    .topo-do-site h1 {
+        font-size: 28px; 
+        line-height: 36px;
+        text-align: center;
+    }
+
+    .topo-do-site .txt-topo-site p {
+        text-align: center;
+        font-size: 15px; 
+    }
+
+    .topo-do-site .btn-contato {
+        display: block; 
+        text-align: center;
+    }
+
+    .topo-do-site .img-topo-site img {
+        width: 75%; 
+        max-width: 260px;
+        margin: 0 auto;
+        display: block;
+    }
+
+    section.atuacao, section.ferramentas {
+        padding: 40px 5%;
+    }
+
+    .atuacao-box {
+        max-width: 100%; 
+        padding: 25px 20px; 
+    }
+    
+    .atuacao-box i {
+        font-size: 35px; 
+    }
+
+    .atuacao-box h3 {
+        font-size: 20px;
+    }
+
+    section.sobre {
+        padding: 40px 5%;
+    }
+
+    .sobre .txt-sobre h2 {
+        font-size: 28px;
+        line-height: 32px;
+        text-align: center;
+    }
+
+    .sobre .txt-sobre p {
+        text-align: center;
+        font-size: 15px;
+    }
+    
+    .lista-formacao li {
+        justify-content: flex-start; 
+        text-align: left;
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .btn-social{
+        text-align: center;
+    }
+
+    /* Ajuste da foto no celular */
+    .img-sobre {
+        width: 100%;
+    }
+
+    .img-sobre img {
+        width: 75%;
+        max-width: 400px; 
+        margin: 0 auto 20px auto;
+        display: block;
+    }
+
+    .txt-sobre {
+        width: 100%;
+    }
+
+    .meu-perfil {
+        text-align: center;
+        border-left: none;
+        border-top: 4px solid #7012dd;
+        border-radius: 0 0 10px 10px;
+        padding: 15px;
+    }
+
+    .meu-perfil .destaque-perfil {
+        font-size: 15px; 
+        line-height: 24px;
+    }
+
+    /* Correção do layout de Projetos no celular */
+    section.portfolio {
+        padding: 40px 5%;
+    }
+
+    .grid-portfolio {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .img-port {
+        height: 300px; 
+    }
+    
+    section.formulario {
+        padding: 40px 5%;
+    }
+
+    footer {
+        padding: 40px 5%;
+    }
+
+    footer .flex {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    footer .line-footer {
+        text-align: center;
+    }
+    
+    footer .line-footer p {
+        font-size: 14px;
+    }
+
+    .titulo-projeto { font-size: 32px; }
+    .btn-voltar { padding: 10px 22px; font-size: 14px; }
+}

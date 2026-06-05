@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+
+    <script src="menu.js" defer></script>
+
+    <title>Portfólio | AVNS</title>
+</head>
+<body>
+    
+    <header>
+        <div class="interface">
+            <div class="logo">
+                <a href="#inicio">
+                    <img src="images/Av ns - logo.png" alt="Logo - avns">
+                </a>
+            </div>
+            
+            <nav class="menu-desktop">
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#atuacao">Áreas de Atuação</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#ferramentas">Ferramentas</a></li>
+                    <li><a href="#portfolio">Projetos</a></li>
+                </ul>
+            </nav>
+
+            <div class="btn-contato">
+                <a href="#contato">
+                    <button>Contato</button>
+                </a>
+            </div>
+            
+            <div class="btn-abrir-menu" id="btn-menu">
+                <i class="bi bi-list"></i>
+            </div>
+
+            <div class="menu-mobile" id="menu-mobile">
+                <div class="btn-fechar">
+                    <i class="bi bi-x-lg"></i>
+                </div>
+
+                <nav>
+                    <ul>
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#atuacao">Áreas de Atuação</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#ferramentas">Ferramentas</a></li>
+                        <li><a href="#portfolio">Projetos</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </nav>
+
+            </div>
+            <div class="overlay-menu" id="overlay-menu"></div>
+        </div>
+    </header>
+
+    <main>
+        <section class="topo-do-site" id="inicio">
+            <div class="interface">
+                <div class="flex">
+                    <div class="txt-topo-site">
+                        <h1>TRANSFORMANDO IDEIAS<span>.</span></h1>
+                        <p>Criatividade, estratégia e comunicação são os pilares do meu trabalho. Apaixonado por publicidade, audiovisual e marketing digital, busco transformar ideias em projetos que conectam pessoas, contam histórias e geram resultados reais.</p>
+
+                        <div class="btn-contato">
+                            <a href="#contato">
+                                <button>Entre em contato</button>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="img-topo-site">
+                        <img src="images/eu-png (1).png" alt="Antônio Vitor">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="atuacao" id="atuacao">
+            <div class="interface">
+                <h2 class="titulo">ÁREAS DE <span>ATUAÇÃO.</span></h2>
+                <div class="flex">
+                    <div class="atuacao-box">
+                        <i class="bi bi-share-fill"></i>
+                        <h3>Social Media</h3>
+                    </div>
+                    <div class="atuacao-box">
+                        <i class="bi bi-camera-video-fill"></i>
+                        <h3>Produção Audiovisual</h3>
+                    </div>
+                    <div class="atuacao-box">
+                        <i class="bi bi-megaphone-fill"></i>
+                        <h3>Marketing Digital</h3>
+                    </div>
+                    <div class="atuacao-box">
+                        <i class="bi bi-diagram-3-fill"></i>
+                        <h3>Planejamento Estratégico</h3>
+                    </div>
+                    <div class="atuacao-box">
+                        <i class="bi bi-palette-fill"></i>
+                        <h3>Direção de Arte</h3>
+                    </div>
+                    <div class="atuacao-box">
+                        <i class="bi bi-pencil-square"></i>
+                        <h3>Criação de Conteúdo</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="sobre" id="sobre">
+            <div class="interface">
+                <div class="flex-sobre">
+                    <div class="img-sobre">
+                        <img src="images/eu-png sorrindo.png" alt="Foto Antônio Vitor">
+                    </div>
+                    
+                    <div class="txt-sobre">
+                        <h2>MUITO PRAZER, <span>SOU ANTÔNIO VITOR.</span></h2>
+                        <p>Criatividade, estratégia e comunicação são os pilares que guiam meu trabalho. Sou apaixonado por publicidade, audiovisual e marketing digital, áreas que me permitem transformar ideias em projetos capazes de conectar pessoas, contam histórias e geram resultados.</p>
+                        <p>Gosto de pensar além do óbvio, criar soluções estratégicas e explorar novas formas de comunicar. Estou em constante evolução, buscando aprender, inovar e contribuir para projetos que façam a diferença.</p>
+                        
+                        <ul class="lista-formacao">
+                            <li><i class="bi bi-person-fill"></i> 19 anos</li>
+                            <li><i class="bi bi-book-half"></i> Graduando em Publicidade e Propaganda (1º período) - UFRN</li>
+                            <li><i class="bi bi-laptop"></i> Técnico em Informática - IFRN</li>
+                            <li><i class="bi bi-award-fill"></i> Marketing Digital e Influência - SENAC</li>
+                        </ul>
+                        
+                        <div class="meu-perfil">
+                            <h3>MEU <span>PERFIL.</span></h3>
+                            <p class="destaque-perfil">Criativo &bull; Comunicativo &bull; Proativo &bull; Estratégico &bull; Otimista &bull; Responsável</p>
+                        </div>
+
+                        <div class="btn-social">
+                            <a href="https://www.instagram.com/antoniovinasso?igsh=ZWtnZ3ptaGhsNzlm" target="_blank"><button><i class="bi bi-instagram"></i></button></a>
+                            <a href="https://www.linkedin.com/in/antônio-souza-09b8623b5?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank"><button><i class="bi bi-linkedin"></i></button></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="ferramentas" id="ferramentas">
+            <div class="interface">
+                <h2 class="titulo">MINHAS <span>FERRAMENTAS.</span></h2>
+                <div class="flex">
+                    <div class="atuacao-box">
+                        <i class="bi bi-brush-fill"></i>
+                        <h3>Canva</h3>
+                    </div>
+                    <div class="atuacao-box">
+                        <i class="bi bi-film"></i>
+                        <h3>CapCut</h3>
+                    </div>
+                    <div class="atuacao-box">
+                        <i class="bi bi-stars"></i>
+                        <h3>Inteligência Artificial</h3>
+                        <p>(Geração de Imagens)</p>
+                    </div>
+                    <div class="atuacao-box">
+                        <i class="bi bi-vector-pen"></i>
+                        <h3>Figma</h3>
+                        <p>(em desenvolvimento)</p>
+                    </div>
+                    <div class="atuacao-box">
+                        <i class="bi bi-image-fill"></i>
+                        <h3>Photoshop</h3>
+                        <p>(em desenvolvimento)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="portfolio" id="portfolio">
+            <div class="interface">
+                <h2 class="titulo">MEU <span>PORTFÓLIO.</span></h2>
+                
+                <div class="grid-portfolio">
+                    
+                    <div class="card-projeto">
+                        <a href="arco-identidade.html">
+                            <div class="img-port" style="background-image: url('images/logo-princ.png'); background-position: center; background-size: contain; background-repeat: no-repeat; background-color: #050505;">
+                                <div class="overlay">
+                                    <span class="btn-acessar">Ver Projeto</span>
+                                </div>
+                            </div>
+                        </a>
+                        <div class="info-projeto">
+                            <h3>Identidade Visual</h3>
+                            <p>Arco Studio · Design (Branding)</p>
+                        </div>
+                    </div>
+
+                    <div class="card-projeto">
+                        <a href="docs/Arco Studio - Estratégia de Marketing.pdf" target="_blank">
+                            <div class="img-port" style="background-image: url('images/capa-estrategia.png'); background-position: center; background-size: cover;">
+                                <div class="overlay">
+                                    <span class="btn-acessar">Abrir PDF</span>
+                                </div>
+                            </div>
+                        </a>
+                        <div class="info-projeto">
+                            <h3>Estratégia de Marketing</h3>
+                            <p>Arco Studio · Planejamento (PDF)</p>
+                        </div>
+                    </div>
+
+                    <div class="card-projeto">
+                        <a href="outdoor.html">
+                            <div class="img-port">
+                                <video autoplay loop muted playsinline class="video-bg">
+                                    <source src="images/videofinal.mp4" type="video/mp4">
+                                </video>
+                                <div class="overlay">
+                                    <span class="btn-acessar">Assistir Vídeo</span>
+                                </div>
+                            </div>
+                        </a>
+                        <div class="info-projeto">
+                            <h3>Outdoor Digital</h3>
+                            <p>Produção Audiovisual - Outdoor</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        
+        <section class="formulario" id="contato">
+            <div class="interface">
+                <h2 class="titulo">FALA <span>COMIGO.</span></h2>
+
+                <form action="https://formsubmit.co/antoniovinasso1@gmail.com" method="POST">
+                    <input type="text" name="Nome" placeholder="Seu nome completo:" required>
+                    <input type="email" name="Email" placeholder="Seu e-mail:" required>
+                    <input type="text" name="Celular" placeholder="Seu celular:">
+                    <textarea name="Mensagem" placeholder="Sua mensagem" required></textarea>
+                    
+                    <input type="hidden" name="_captcha" value="false">
+
+                    <div class="btn-enviar"><input type="submit" value="ENVIAR"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="interface">
+            <div class="line-footer">
+                <div class="flex">
+                    <div class="logo-footer">
+                        <img src="images/Av ns - logo.png" alt="Logotipo">
+                    </div>
+                    <div class="btn-social">
+                        <a href="https://www.instagram.com/antoniovinasso?igsh=ZWtnZ3ptaGhsNzlm" target="_blank"><button><i class="bi bi-instagram"></i></button></a>
+                        <a href="https://www.linkedin.com/in/antônio-souza-09b8623b5?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank"><button><i class="bi bi-linkedin"></i></button></a>
+                    </div>
+                </div>
+            </div>
+            <div class="line-footer borda">
+                <p><i class="bi bi-envelope-fill"></i> <a href="mailto:antoniovinasso1@gmail.com">contato: antoniovinasso1@gmail.com</a></p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
